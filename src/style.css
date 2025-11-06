@@ -5,6 +5,9 @@
   gap: 20px;
   padding: 20px;
   justify-items: center; /*center cards horizontally */
+  background-color: #fff; /* Optional: background for the container */
+  border-radius: 12px;     /* Optional: rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow */
 }
 
 .dog-card {
