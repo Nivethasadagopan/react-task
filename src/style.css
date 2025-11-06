@@ -1,31 +1,38 @@
+/* Center the entire container on the page */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0; /* Optional: light background */
+}
 
+/* Gallery container */
 .dog-gallery {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);/* 4 columns*/
-  gap: 30px;
-  padding: 30px;
-  justify-items: center; /*center cards horizontally */
-  background-color: #fff; /* Optional: background for the container */
-  border-radius: 12px;     /* Optional: rounded corners */
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow */
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 6px; /* Reduced spacing between images */
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
+/* Individual dog card */
 .dog-card {
-  width: 180px;
+  width: 160px;
   text-align: center;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 2px;
   background-color: #f9f9f9;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
 }
 
+/* Dog image styling */
 .dog-card img {
-  
-  width: 160px;       /* Set a fixed width */
-  height: 160px;      /* Set a fixed height */
-  object-fit: cover;  /* Ensures the image fills the box without distortion */
-  border-radius: 6px; /* Optional: rounded corners */
+  width: 148px;
+  height: 148px;
+  object-fit: cover;
+  border-radius: 6px;
 }
-
-
