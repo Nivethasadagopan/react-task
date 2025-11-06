@@ -2,8 +2,8 @@
 .dog-gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);/* 4 columns*/
-  gap: 6px;
-  padding: 10px;
+  gap: 3px;
+  padding: 3px;
   justify-items: center; /*center cards horizontally */
   background-color: #fff; /* Optional: background for the container */
   border-radius: 12px;     /* Optional: rounded corners */
